@@ -1,0 +1,187 @@
+/* Estilos Generales y Tipografía */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    background-color: #f4f7f9;
+    color: #333;
+}
+
+h1, h2, h3, h4 {
+    color: #005a8d;
+}
+
+/* Encabezado y Navegación */
+header {
+    background-color: #0077c2;
+    color: white;
+    padding: 1rem 0;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2em;
+    color: white;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: #005a8d;
+}
+
+/* Contenido Principal */
+main {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 20px;
+}
+
+section {
+    margin-bottom: 2.5rem;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #ccc;
+    margin: 2rem 0;
+}
+
+/* Estilo de Tarjetas */
+.card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    margin-bottom: 1rem;
+}
+
+.criteria-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    text-align: center;
+}
+
+.criteria-container canvas {
+    background-color: #eef5f9;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+/* Sección Ejemplo Árbol */
+#canvas-ejemplo-arbol {
+    width: 100%;
+    background-color: #f0f9ff;
+    border-radius: 8px;
+}
+
+.explanation-text {
+    margin-top: 15px;
+}
+
+/* Sección Explorar */
+#canvas-explora {
+    background-color: #eef5f9;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.explora-controls {
+    margin-bottom: 15px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.explora-controls input[type="range"] {
+    flex-grow: 1;
+    cursor: pointer;
+}
+
+/* Sección Práctica (Quiz) */
+.quiz-question {
+    margin-bottom: 20px;
+}
+
+.quiz-question p {
+    font-weight: bold;
+}
+
+.options label {
+    display: block;
+    margin: 5px 0;
+    padding: 10px;
+    background-color: #f0f0f0;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.options label:hover {
+    background-color: #e0e0e0;
+}
+
+.options input[type="radio"] {
+    margin-right: 10px;
+}
+
+button {
+    display: block;
+    margin: 20px 0;
+    padding: 12px 25px;
+    border: none;
+    background-color: #28a745;
+    color: white;
+    font-size: 1em;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+#quiz-results {
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+/* Estilo para la retroalimentación del quiz */
+.feedback {
+    font-size: 0.9em;
+    font-weight: bold;
+    color: #c0392b; /* Rojo */
+    margin-top: 8px;
+    padding: 8px;
+    background-color: #fbeae5;
+    border-radius: 5px;
+    border-left: 4px solid #c0392b;
+}
+
+/* Pie de Página */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    background-color: #343a40;
+    color: #f8f9fa;
+}

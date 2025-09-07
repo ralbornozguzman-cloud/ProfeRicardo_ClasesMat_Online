@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprendiendo Semejanza de Triángulos</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" id="MathJax-script" async></script>
+</head>
+<body>
+
+    <header>
+        <h1>Semejanza de Triángulos 📐</h1>
+        <nav>
+            <a href="#aprende" class="nav-link">Aprende</a>
+            <a href="#explora" class="nav-link">Explora</a>
+            <a href="#practica" class="nav-link">Practica</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="aprende">
+            <h2>1. Aprende los Conceptos Clave</h2>
+            <div class="card">
+                <h3>¿Qué es la Semejanza?</h3>
+                <p>Dos triángulos son <strong>semejantes</strong> si tienen la misma forma, pero no necesariamente el mismo tamaño. Esto significa que sus ángulos correspondientes son iguales y sus lados correspondientes son proporcionales.</p>
+            </div>
+
+            <h3>Criterios de Semejanza</h3>
+            <div class="criteria-container">
+                <div class="card">
+                    <h4>Criterio Ángulo-Ángulo (AA)</h4>
+                    <p>Si dos ángulos de un triángulo son iguales a dos ángulos de otro, los triángulos son semejantes.</p>
+                    <canvas id="canvas-aa" width="250" height="150"></canvas>
+                </div>
+                <div class="card">
+                    <h4>Criterio Lado-Ángulo-Lado (LAL)</h4>
+                    <p>Si dos lados son proporcionales y el ángulo entre ellos es igual, los triángulos son semejantes.</p>
+                    <canvas id="canvas-lal" width="250" height="150"></canvas>
+                </div>
+                <div class="card">
+                    <h4>Criterio Lado-Lado-Lado (LLL)</h4>
+                    <p>Si los tres lados de un triángulo son proporcionales a los tres lados de otro, son semejantes.</p>
+                    <canvas id="canvas-lll" width="250" height="150"></canvas>
+                </div>
+            </div>
+
+            <h3>Ejemplo de la Vida Real: Cálculo de Alturas</h3>
+            <div class="card">
+                <h4>Calculando la altura de un árbol con su sombra</h4>
+                <canvas id="canvas-ejemplo-arbol" width="850" height="250"></canvas>
+                <div class="explanation-text">
+                    <p>En la simulación, el sol proyecta sombras del árbol y de la persona, creando dos triángulos rectángulos semejantes (por el criterio AA, ya que comparten el ángulo del sol y ambos tienen un ángulo de 90°).</p>
+                    <p>La proporción de sus lados es: $$ \frac{\text{altura del árbol}}{\text{tu altura}} = \frac{\text{sombra del árbol}}{\text{tu sombra}} $$</p>
+                    <p>Reemplazando con los valores del ejemplo: $$ \frac{h}{1.7} = \frac{6}{2} \implies h = 1.7 \times 3 = 5.1 \text{ metros} $$</p>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="explora">
+            <h2>2. Explora Interactivamente</h2>
+            <div class="card">
+                <div class="explora-controls">
+                    <label for="ratio-slider">Define la Razón de Semejanza (k): <span id="ratio-value">1.5</span></label>
+                    <input type="range" id="ratio-slider" min="0.5" max="3" value="1.5" step="0.1">
+                </div>
+                <p>Arrastra los vértices (círculos rojos) del <strong>Triángulo A</strong>. El <strong>Triángulo B</strong> se ajustará automáticamente manteniendo la razón 'k' que elegiste. Observa cómo los ángulos se mantienen iguales.</p>
+                <canvas id="canvas-explora" width="800" height="400"></canvas>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="practica">
+            <h2>3. Pon a Prueba tus Conocimientos</h2>
+            <div id="quiz-container" class="card">
+                </div>
+            <button id="submit-quiz">Revisar mis Respuestas</button>
+            <div id="quiz-results"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Aplicación Web creada con la ayuda de Crea AppWeb</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
